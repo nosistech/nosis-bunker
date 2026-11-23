@@ -1,6 +1,7 @@
 # Bunker by NosisTech
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/nosistech/nosis-bunker)
+[![nosistech/nosis-bunker MCP server](https://glama.ai/mcp/servers/nosistech/nosis-bunker/badges/score.svg)](https://glama.ai/mcp/servers/nosistech/nosis-bunker)
 
 Bunker is an offline scanner for crypto addresses. You paste your addresses. The tool shows which addresses show their public key to the world. Then it gives you a calm plan, step by step, to hide what you can.
 
