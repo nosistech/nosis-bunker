@@ -3,6 +3,8 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/nosistech/nosis-bunker)
 [![nosistech/nosis-bunker MCP server](https://glama.ai/mcp/servers/nosistech/nosis-bunker/badges/score.svg)](https://glama.ai/mcp/servers/nosistech/nosis-bunker)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nosistech-nosis-bunker-1e0d4f09/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nosistech-nosis-bunker-1e0d4f09)
+
 Bunker is an offline scanner for crypto addresses. You paste your addresses. The tool shows which addresses show their public key to the world. Then it gives you a calm plan, step by step, to hide what you can.
 
 The tool runs only on your device. It does not connect to a wallet. It does not send or store anything. It knows more than 100 networks. It works in English and Spanish, for people and for AI agents.
